@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetalCraft — Precision Manufacturing</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- sticky header — hidden until hero scrolls out -->
+  <header class="sticky-bar" id="stickyBar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">Metal<span>Craft</span></a>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn-nav">Request Catalogue</a>
+      </nav>
+      <button class="ham" id="ham" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO / FIRST FOLD -->
+  <section class="hero" id="hero">
+    <!-- inline nav shown in hero -->
+    <div class="container">
+      <nav class="hero-nav">
+        <a href="#" class="brand">Metal<span>Craft</span></a>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="btn-nav">Request Catalogue</a></li>
+        </ul>
+        <button class="ham hero-ham" id="heroHam" aria-label="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="container hero-body">
+      <div class="hero-text">
+        <p class="badge">Trusted by 500+ manufacturers</p>
+        <h1>
+          Precision <span class="accent">Metal</span><br />
+          Products for Every<br />
+          Industry
+        </h1>
+        <p class="hero-desc">
+          From laser-cut sheet metal to custom aluminum tubing — we deliver quality parts with fast turnaround times and expert support.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn-primary">Explore Products</a>
+          <a href="#faq" class="btn-ghost">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=700&q=80" alt="Precision metal manufacturing" />
+        <div class="hero-img-badge">
+          <strong>15+</strong>
+          <span>Years of expertise</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- bg texture dots handled in CSS -->
+  </section>
+
+  <!-- mobile drawer -->
+  <div class="drawer" id="drawer">
+    <button class="drawer-close" id="drawerClose">✕</button>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn-primary" style="margin-top:1rem;text-align:center;">Request Catalogue</a>
+    </nav>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats-inner">
+      <div class="stat-item">
+        <strong><span class="count" data-to="500">0</span>+</strong>
+        <span>Clients worldwide</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <strong><span class="count" data-to="15">0</span>yrs</strong>
+        <span>Industry experience</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <strong><span class="count" data-to="98">0</span>%</strong>
+        <span>On-time delivery</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <strong><span class="count" data-to="10000">0</span>+</strong>
+        <span>Parts shipped monthly</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS / CAROUSEL -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Our Products</p>
+        <h2><span class="accent">Quality</span> Products We Offer</h2>
+        <p class="section-sub">Browse our range of precision-engineered metal products available for custom orders.</p>
+      </div>
+    </div>
+
+    <!-- carousel -->
+    <div class="carousel-outer">
+      <div class="container">
+        <div class="carousel-track" id="carouselTrack">
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80" alt="Laser Cut Sheet Metal" loading="lazy" />
+              <!-- zoom shown on hover -->
+              <div class="card-zoom">
+                <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1000&q=90" alt="" />
+              </div>
+              <div class="card-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-cat">Sheet Metal</p>
+              <h3>Laser Cut Panels</h3>
+              <p class="card-desc">High-precision laser cutting for complex shapes and fine tolerances.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Aluminum Tubing" loading="lazy" />
+              <div class="card-zoom">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&q=90" alt="" />
+              </div>
+              <div class="card-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-cat">Aluminum</p>
+              <h3>Aluminum Tubing</h3>
+              <p class="card-desc">Custom lengths and diameters for structural and mechanical applications.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80" alt="Metal Fabrication" loading="lazy" />
+              <div class="card-zoom">
+                <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1000&q=90" alt="" />
+              </div>
+              <div class="card-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-cat">Fabrication</p>
+              <h3>Custom Fabrication</h3>
+              <p class="card-desc">Bending, welding and forming to your exact specifications.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&q=80" alt="Steel Profiles" loading="lazy" />
+              <div class="card-zoom">
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1000&q=90" alt="" />
+              </div>
+              <div class="card-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-cat">Steel</p>
+              <h3>Steel Profiles</h3>
+              <p class="card-desc">Standard and custom steel sections for construction and machinery.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80" alt="CNC Machined Parts" loading="lazy" />
+              <div class="card-zoom">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1000&q=90" alt="" />
+              </div>
+              <div class="card-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-cat">CNC</p>
+              <h3>CNC Machined Parts</h3>
+              <p class="card-desc">Tight-tolerance components machined from solid billet.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=600&q=80" alt="Powder Coating" loading="lazy" />
+              <div class="card-zoom">
+                <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=1000&q=90" alt="" />
+              </div>
+              <div class="card-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-cat">Finishing</p>
+              <h3>Powder Coating</h3>
+              <p class="card-desc">Durable, uniform coating in any RAL colour for metal parts.</p>
+            </div>
+          </div>
+
+        </div><!-- /carousel-track -->
+
+        <div class="carousel-controls">
+          <button class="c-btn" id="cPrev" aria-label="previous">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M11 14L6 9L11 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="c-dots" id="cDots"></div>
+          <button class="c-btn" id="cNext" aria-label="next">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M7 4L12 9L7 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?w=800&q=80" alt="Our manufacturing facility" loading="lazy" />
+      </div>
+      <div class="about-text">
+        <p class="section-label">About Us</p>
+        <h2>Built on <span class="accent">Precision</span> and Trust</h2>
+        <p>We've been supplying precision metal products to manufacturers, engineers and builders for over 15 years. Our team combines old-school craftsmanship with modern CNC and laser technology.</p>
+        <p>Every part we produce goes through rigorous quality checks before it leaves our facility — because your project depends on it.</p>
+        <ul class="about-points">
+          <li>
+            <div class="point-icon">✓</div>
+            <div>
+              <strong>ISO 9001 Certified</strong>
+              <span>Quality management you can rely on.</span>
+            </div>
+          </li>
+          <li>
+            <div class="point-icon">✓</div>
+            <div>
+              <strong>Fast Turnaround</strong>
+              <span>Most orders shipped within 5 business days.</span>
+            </div>
+          </li>
+          <li>
+            <div class="point-icon">✓</div>
+            <div>
+              <strong>Custom Orders Welcome</strong>
+              <span>No minimum order quantity on custom parts.</span>
+            </div>
+          </li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="margin-top:2rem;display:inline-block;">Get a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ — matches Figma exactly -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 class="faq-title"><span class="accent">Frequently</span> Asked Questions</h2>
+
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">
+            <span>What is the purpose of a laser cutter for sheet metal?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none">
+              <path d="M18 15L12 9L6 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-a">
+            <p>It is designed to cut various types of sheet metal with precision, allowing for intricate designs and shapes that are essential in modern manufacturing. Laser cutters offer speed, accuracy, and the ability to produce complex geometries without tooling costs.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>What are the benefits of using aluminum tubing in manufacturing?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-a">
+            <p>Aluminum tubing is lightweight yet strong, corrosion-resistant, and easy to machine or weld. It's widely used in aerospace, automotive, and construction industries for its excellent strength-to-weight ratio and long service life.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>How is aluminum tubing produced?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-a">
+            <p>Aluminum tubing is produced through extrusion — aluminum billets are heated and forced through a die to create the desired cross-section. It can also be drawn or rolled depending on the required tolerances and surface finish.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>What are the common applications of aluminum tubing?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-a">
+            <p>Common applications include structural framing, fluid transfer systems, heat exchangers, bicycle frames, handrails, and automotive components. Its versatility makes it suitable for both light and heavy-duty applications.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Can aluminum tubing be customized?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-a">
+            <p>Yes — we offer custom lengths, diameters, wall thicknesses and alloy grades. Surface treatments such as anodizing or powder coating can also be applied. Contact us with your specifications for a tailored quote.</p>
+          </div>
+        </div>
+
+      </div><!-- /faq-list -->
+
+      <!-- Catalogue CTA — matches Figma -->
+      <div class="catalogue-cta" id="contact">
+        <div class="catalogue-left">
+          <h3>Want us to email the entire catalogue?</h3>
+          <p>Enter your email and an expert will share the catalogue with you.</p>
+        </div>
+        <div class="catalogue-right">
+          <input type="email" id="catEmail" placeholder="Email Address" aria-label="Email Address" />
+          <button class="btn-primary" id="catBtn">Request Catalogue</button>
+          <p class="cat-success" id="catSuccess"></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="brand">Metal<span>Craft</span></a>
+        <p>Precision metal products delivered fast.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="footer-copy container">© 2025 MetalCraft. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
